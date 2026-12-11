@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Potpourri</title>
+  <link rel="stylesheet" href="../src/ui/tokens.css">
+  <style>
+    main { max-width: 640px; margin: 0 auto; padding: 40px 20px; }
+    .hero { display: flex; align-items: center; gap: 16px; margin-bottom: 6px; }
+    .hero img { width: 56px; height: 56px; }
+    h1 { font-size: 26px; }
+    h2 { font-size: 15px; margin: 28px 0 8px; }
+    .tool { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-top: 1px solid var(--pp-border); }
+    .tool .text { flex: 1; }
+    .promise { background: var(--pp-bg2); border-radius: 12px; padding: 14px 16px; }
+    .langs { display: flex; gap: 6px; margin-left: auto; }
+    kbd { font-family: var(--pp-mono); background: var(--pp-bg3); padding: 1px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body class="pp-page">
+  <main>
+    <div class="hero">
+      <img src="../icons/icon-128.png" alt="">
+      <div>
+        <h1 data-i18n="welcomeTitle"></h1>
+        <div class="pp-muted" data-i18n="welcomeSub"></div>
+      </div>
+      <div class="langs" role="group" data-i18n-attr="aria-label:language">
+        <button class="pp-chip" data-lang="auto"></button>
+        <button class="pp-chip" data-lang="en">EN</button>
+        <button class="pp-chip" data-lang="tr">TR</button>
+      </div>
+    </div>
+    <h2 data-i18n="welcomeTools"></h2>
+    <div id="tools"></div>
+    <h2 data-i18n="welcomeShortcuts"></h2>
+    <p><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> <span data-i18n="toolColorName"></span></p>
+    <p><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd> <span data-i18n="toolFontName"></span></p>
+    <p class="pp-muted" data-i18n="welcomeShortcutsHint"></p>
+    <h2 data-i18n="welcomePrivacy"></h2>
+    <div class="promise" data-i18n="welcomePrivacyText"></div>
+    <p><button id="done" class="pp-btn pp-primary" data-i18n="welcomeDone"></button></p>
+  </main>
+  <script type="module" src="welcome.js"></script>
+</body>
+</html>

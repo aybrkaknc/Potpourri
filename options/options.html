@@ -1,0 +1,59 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Potpourri</title>
+  <link rel="stylesheet" href="../src/ui/tokens.css">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body class="pp-page">
+  <div class="layout">
+    <nav aria-label="Sections">
+      <div class="brand"><img src="../icons/icon-48.png" alt=""><strong>Potpourri</strong></div>
+      <a href="#general" data-i18n="optGeneral"></a>
+      <a href="#appearance" data-i18n="optAppearance"></a>
+      <a href="#tools" data-i18n="optTools"></a>
+      <a href="#backup" data-i18n="optBackup"></a>
+    </nav>
+    <main>
+      <section id="general">
+        <h2 data-i18n="optGeneral"></h2>
+        <label class="field"><span data-i18n="optLanguage"></span>
+          <select id="lang" class="pp-select">
+            <option value="auto" data-i18n="langAuto"></option>
+            <option value="en">English</option>
+            <option value="tr">Türkçe</option>
+          </select>
+        </label>
+        <label class="field"><span data-i18n="optDisabledSites"></span>
+          <textarea id="sites" class="pp-textarea" rows="4" spellcheck="false" placeholder="example.com"></textarea>
+        </label>
+        <p class="pp-muted" data-i18n="optDisabledSitesHint"></p>
+      </section>
+      <section id="appearance">
+        <h2 data-i18n="optAppearance"></h2>
+        <div class="field"><span data-i18n="optAccent"></span>
+          <div class="accents" id="accents"></div>
+        </div>
+        <p class="pp-muted" data-i18n="optThemeHint"></p>
+      </section>
+      <section id="tools">
+        <h2 data-i18n="optTools"></h2>
+        <div id="toolList"></div>
+      </section>
+      <section id="backup">
+        <h2 data-i18n="optBackup"></h2>
+        <p class="pp-muted" data-i18n="optBackupHint"></p>
+        <div class="buttons">
+          <button id="export" class="pp-btn" data-i18n="optExport"></button>
+          <button id="import" class="pp-btn" data-i18n="optImport"></button>
+          <button id="reset" class="pp-btn" data-i18n="optReset"></button>
+        </div>
+        <p id="msg" class="pp-muted" role="status"></p>
+      </section>
+    </main>
+  </div>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,380 @@
+{
+  "extName": {
+    "message": "Potpourri"
+  },
+  "extDesc": {
+    "message": "Küçük tarayıcı araçlarından oluşan bir alet çantası: görsel kaydetme, yakınlaştırma, EXIF, renk seçici, font bulucu."
+  },
+  "cmdColorPicker": {
+    "message": "Renk seçiciyi aç"
+  },
+  "cmdFontFinder": {
+    "message": "Sayfadaki bir fontu incele"
+  },
+  "catAll": {
+    "message": "Tümü"
+  },
+  "catImage": {
+    "message": "Görsel"
+  },
+  "catColor": {
+    "message": "Renk ve tipografi"
+  },
+  "catWeb": {
+    "message": "Gizlilik ve web"
+  },
+  "catText": {
+    "message": "Metin"
+  },
+  "toolSaveImageName": {
+    "message": "Görseli kaydet"
+  },
+  "toolSaveImageDesc": {
+    "message": "Görseli PNG, JPG, WebP veya orijinal olarak kaydet."
+  },
+  "toolHoverZoomName": {
+    "message": "Üzerine gelince yakınlaştır"
+  },
+  "toolHoverZoomDesc": {
+    "message": "Görselin üzerine gelince tam boyutunu göster."
+  },
+  "toolExifName": {
+    "message": "EXIF görüntüleyici"
+  },
+  "toolExifDesc": {
+    "message": "Kamera, tarih ve konum verisini oku. Temiz kopya kaydet."
+  },
+  "toolColorName": {
+    "message": "Renk seçici"
+  },
+  "toolColorDesc": {
+    "message": "Ekrandan renk seç, kontrastı denetle, sayfa paletini çıkar."
+  },
+  "toolFontName": {
+    "message": "Font bulucu"
+  },
+  "toolFontDesc": {
+    "message": "Bir metne tıkla, fontunu, boyutunu ve kalınlığını gör."
+  },
+  "menuSavePng": {
+    "message": "PNG olarak kaydet"
+  },
+  "menuSaveJpg": {
+    "message": "JPG olarak kaydet"
+  },
+  "menuSaveWebp": {
+    "message": "WebP olarak kaydet"
+  },
+  "menuSaveOriginal": {
+    "message": "Orijinali kaydet"
+  },
+  "menuExifView": {
+    "message": "EXIF verisini görüntüle"
+  },
+  "setJpgQuality": {
+    "message": "JPG kalitesi"
+  },
+  "setWebpQuality": {
+    "message": "WebP kalitesi"
+  },
+  "setZoomShift": {
+    "message": "Sadece Shift basılıyken yakınlaştır"
+  },
+  "setZoomSize": {
+    "message": "En büyük önizleme boyutu (pencerenin %)"
+  },
+  "setZoomDelay": {
+    "message": "Önizleme gecikmesi (ms)"
+  },
+  "setHistorySize": {
+    "message": "Geçmişte tutulan renk sayısı"
+  },
+  "searchTools": {
+    "message": "Araç ara"
+  },
+  "openSettings": {
+    "message": "Ayarlar"
+  },
+  "pinTool": {
+    "message": "Aracı sabitle"
+  },
+  "unpinTool": {
+    "message": "Sabitlemeyi kaldır"
+  },
+  "pinned": {
+    "message": "Sabitlenenler"
+  },
+  "recent": {
+    "message": "Son kullanılanlar"
+  },
+  "noToolsFound": {
+    "message": "Aramanla eşleşen araç yok."
+  },
+  "enableOnSite": {
+    "message": "Bu sitede aç"
+  },
+  "disableOnSite": {
+    "message": "Bu sitede kapat"
+  },
+  "close": {
+    "message": "Kapat"
+  },
+  "copy": {
+    "message": "Kopyala"
+  },
+  "copied": {
+    "message": "Kopyalandı"
+  },
+  "panelEmpty": {
+    "message": "Potpourri penceresinden bir araç seç ya da bir görsele sağ tıkla."
+  },
+  "panelError": {
+    "message": "Bu araç yüklenemedi. Tekrar dene."
+  },
+  "saveHint": {
+    "message": "Bir görsele sağ tıkla, Potpourri menüsünden bir biçim seç."
+  },
+  "saveQuality": {
+    "message": "Kalite"
+  },
+  "errSaveFailed": {
+    "message": "Görsel kaydedilemedi."
+  },
+  "errSaveNoImage": {
+    "message": "Görsel adresi bulunamadı."
+  },
+  "errSaveHint": {
+    "message": "Site iznini kontrol edip tekrar dene ya da orijinali kaydet."
+  },
+  "errPermission": {
+    "message": "İzin verilmedi. Kaydetmek için indirme ve görsel erişimine izin ver."
+  },
+  "okSaved": {
+    "message": "Görsel kaydedildi."
+  },
+  "exifHint": {
+    "message": "Bir görsele sağ tıklayıp EXIF verisini görüntüle seç ya da bilgisayarından bir dosya aç."
+  },
+  "exifChoose": {
+    "message": "Bir görsel dosyası seç"
+  },
+  "exifAllow": {
+    "message": "Bu görsele erişime izin ver"
+  },
+  "exifLoading": {
+    "message": "Görsel okunuyor..."
+  },
+  "exifFetchFailed": {
+    "message": "Görsel okunamadı. Erişime izin ver ya da dosyayı kendin seç."
+  },
+  "exifUnsupported": {
+    "message": "Bu görsel biçiminde okunabilir EXIF verisi yok."
+  },
+  "exifGpsWarning": {
+    "message": "Bu görsel konum verisi içeriyor."
+  },
+  "exifNone": {
+    "message": "Bu görselde EXIF verisi bulunamadı."
+  },
+  "exifSummary": {
+    "message": "Özet"
+  },
+  "exifCamera": {
+    "message": "Kamera"
+  },
+  "exifLens": {
+    "message": "Lens"
+  },
+  "exifExposure": {
+    "message": "Pozlama"
+  },
+  "exifDate": {
+    "message": "Tarih"
+  },
+  "exifSoftware": {
+    "message": "Yazılım"
+  },
+  "exifGps": {
+    "message": "GPS"
+  },
+  "exifAllTags": {
+    "message": "Tüm etiketler"
+  },
+  "exifSearch": {
+    "message": "Etiket ara"
+  },
+  "exifStrip": {
+    "message": "EXIF olmadan kaydet"
+  },
+  "exifStripFailed": {
+    "message": "Kaydedilemedi. Başka bir dosya dene."
+  },
+  "exifCopyJson": {
+    "message": "JSON olarak kopyala"
+  },
+  "colorPick": {
+    "message": "Ekrandan renk seç"
+  },
+  "colorSetText": {
+    "message": "Metin rengi yap"
+  },
+  "colorSetBackground": {
+    "message": "Arka plan yap"
+  },
+  "colorHistory": {
+    "message": "Geçmiş"
+  },
+  "colorContrast": {
+    "message": "Kontrast denetimi"
+  },
+  "colorContrastHint": {
+    "message": "Karşılaştırmak için bir metin rengi ve bir arka plan rengi seç."
+  },
+  "colorSampleText": {
+    "message": "Örnek metin"
+  },
+  "colorLarge": {
+    "message": "büyük metin"
+  },
+  "colorPass": {
+    "message": "geçer"
+  },
+  "colorFail": {
+    "message": "kalır"
+  },
+  "colorNoEyedropper": {
+    "message": "Bu tarayıcı renk damlalığını desteklemiyor."
+  },
+  "colorPickFailed": {
+    "message": "Renk seçilemedi. Tekrar dene."
+  },
+  "colorPalette": {
+    "message": "Sayfa paletini çıkar"
+  },
+  "colorPaletteEmpty": {
+    "message": "Bu sayfada renk bulunamadı."
+  },
+  "colorPaletteFailed": {
+    "message": "Palet bu sayfadan okunamadı."
+  },
+  "fontTitle": {
+    "message": "Font ayrıntıları"
+  },
+  "fontGenericUsed": {
+    "message": "Bu aile için tarayıcı varsayılanına düşüyor."
+  },
+  "fontRendered": {
+    "message": "Tarayıcının çizdiği font"
+  },
+  "fontStack": {
+    "message": "Font listesi"
+  },
+  "fontSize": {
+    "message": "Boyut"
+  },
+  "fontWeight": {
+    "message": "Kalınlık"
+  },
+  "fontLineHeight": {
+    "message": "Satır yüksekliği"
+  },
+  "fontLetterSpacing": {
+    "message": "Harf aralığı"
+  },
+  "fontColor": {
+    "message": "Renk"
+  },
+  "fontCopyCss": {
+    "message": "CSS olarak kopyala"
+  },
+  "fontGoogle": {
+    "message": "Google Fonts'ta ara"
+  },
+  "fontAgain": {
+    "message": "Başka bir tane incele"
+  },
+  "fontHint": {
+    "message": "Fontunu görmek için bir metne tıkla. İptal için Esc."
+  },
+  "welcomeTitle": {
+    "message": "Potpourri'ye hoş geldin"
+  },
+  "welcomeSub": {
+    "message": "Tek eklentide küçük araçlardan oluşan bir alet çantası."
+  },
+  "welcomeTools": {
+    "message": "Araçlar"
+  },
+  "welcomeShortcuts": {
+    "message": "Kısayollar"
+  },
+  "welcomeShortcutsHint": {
+    "message": "Kısayolları chrome://extensions/shortcuts adresinden değiştirebilirsin."
+  },
+  "welcomePrivacy": {
+    "message": "Gizlilik"
+  },
+  "welcomePrivacyText": {
+    "message": "Her şey cihazında çalışır. Potpourri hiçbir yere veri göndermez ve izleme yapmaz."
+  },
+  "welcomeDone": {
+    "message": "Potpourri'yi kullanmaya başla"
+  },
+  "language": {
+    "message": "Dil"
+  },
+  "langAuto": {
+    "message": "Otomatik"
+  },
+  "optGeneral": {
+    "message": "Genel"
+  },
+  "optAppearance": {
+    "message": "Görünüm"
+  },
+  "optTools": {
+    "message": "Araçlar"
+  },
+  "optBackup": {
+    "message": "Yedekle ve geri yükle"
+  },
+  "optLanguage": {
+    "message": "Dil"
+  },
+  "optDisabledSites": {
+    "message": "Sürekli açık araçların kapalı olduğu siteler"
+  },
+  "optDisabledSitesHint": {
+    "message": "Her satıra bir site yaz, örneğin example.com."
+  },
+  "optAccent": {
+    "message": "Vurgu rengi"
+  },
+  "optThemeHint": {
+    "message": "Açık ve koyu mod sistemini izler."
+  },
+  "optBackupHint": {
+    "message": "Ayarlarını bir dosyaya aktar ya da dosyadan geri yükle. Renk geçmişi bu cihazda kalır."
+  },
+  "optExport": {
+    "message": "Ayarları dışa aktar"
+  },
+  "optImport": {
+    "message": "Ayarları içe aktar"
+  },
+  "optReset": {
+    "message": "Varsayılanlara sıfırla"
+  },
+  "optExported": {
+    "message": "Ayarlar dışa aktarıldı."
+  },
+  "optImported": {
+    "message": "Ayarlar içe aktarıldı."
+  },
+  "optImportFailed": {
+    "message": "Bu dosya bir Potpourri ayar dosyası değil."
+  },
+  "optResetConfirm": {
+    "message": "Tüm Potpourri ayarları varsayılana sıfırlansın mı?"
+  }
+}

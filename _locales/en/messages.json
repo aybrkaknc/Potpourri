@@ -1,0 +1,380 @@
+{
+  "extName": {
+    "message": "Potpourri"
+  },
+  "extDesc": {
+    "message": "A toolbox of small browser utilities: image saver, hover zoom, EXIF viewer, color picker, font finder."
+  },
+  "cmdColorPicker": {
+    "message": "Open the color picker"
+  },
+  "cmdFontFinder": {
+    "message": "Inspect a font on the page"
+  },
+  "catAll": {
+    "message": "All"
+  },
+  "catImage": {
+    "message": "Image"
+  },
+  "catColor": {
+    "message": "Color and typography"
+  },
+  "catWeb": {
+    "message": "Privacy and web"
+  },
+  "catText": {
+    "message": "Text"
+  },
+  "toolSaveImageName": {
+    "message": "Save image"
+  },
+  "toolSaveImageDesc": {
+    "message": "Save any image as PNG, JPG, WebP or the original."
+  },
+  "toolHoverZoomName": {
+    "message": "Hover zoom"
+  },
+  "toolHoverZoomDesc": {
+    "message": "Preview the full-size image when you hover over it."
+  },
+  "toolExifName": {
+    "message": "EXIF viewer"
+  },
+  "toolExifDesc": {
+    "message": "Read camera, date and location data. Save a clean copy."
+  },
+  "toolColorName": {
+    "message": "Color picker"
+  },
+  "toolColorDesc": {
+    "message": "Pick colors from the screen, check contrast, get the page palette."
+  },
+  "toolFontName": {
+    "message": "Font finder"
+  },
+  "toolFontDesc": {
+    "message": "Click any text to see its font, size and weight."
+  },
+  "menuSavePng": {
+    "message": "Save as PNG"
+  },
+  "menuSaveJpg": {
+    "message": "Save as JPG"
+  },
+  "menuSaveWebp": {
+    "message": "Save as WebP"
+  },
+  "menuSaveOriginal": {
+    "message": "Save original"
+  },
+  "menuExifView": {
+    "message": "View EXIF data"
+  },
+  "setJpgQuality": {
+    "message": "JPG quality"
+  },
+  "setWebpQuality": {
+    "message": "WebP quality"
+  },
+  "setZoomShift": {
+    "message": "Only zoom while Shift is held"
+  },
+  "setZoomSize": {
+    "message": "Maximum preview size (% of window)"
+  },
+  "setZoomDelay": {
+    "message": "Delay before preview (ms)"
+  },
+  "setHistorySize": {
+    "message": "Colors kept in history"
+  },
+  "searchTools": {
+    "message": "Search tools"
+  },
+  "openSettings": {
+    "message": "Settings"
+  },
+  "pinTool": {
+    "message": "Pin tool"
+  },
+  "unpinTool": {
+    "message": "Unpin tool"
+  },
+  "pinned": {
+    "message": "Pinned"
+  },
+  "recent": {
+    "message": "Recent"
+  },
+  "noToolsFound": {
+    "message": "No tools match your search."
+  },
+  "enableOnSite": {
+    "message": "Enable on this site"
+  },
+  "disableOnSite": {
+    "message": "Disable on this site"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "copy": {
+    "message": "Copy"
+  },
+  "copied": {
+    "message": "Copied"
+  },
+  "panelEmpty": {
+    "message": "Pick a tool from the Potpourri popup, or right-click an image."
+  },
+  "panelError": {
+    "message": "This tool could not be loaded. Try again."
+  },
+  "saveHint": {
+    "message": "Right-click any image and choose Potpourri, then a format."
+  },
+  "saveQuality": {
+    "message": "Quality"
+  },
+  "errSaveFailed": {
+    "message": "The image could not be saved."
+  },
+  "errSaveNoImage": {
+    "message": "No image address was found."
+  },
+  "errSaveHint": {
+    "message": "Check the site permission and try again, or save the original."
+  },
+  "errPermission": {
+    "message": "Permission was not granted. Allow downloads and image access to save."
+  },
+  "okSaved": {
+    "message": "Image saved."
+  },
+  "exifHint": {
+    "message": "Right-click an image and choose View EXIF data, or open a file from your computer."
+  },
+  "exifChoose": {
+    "message": "Choose an image file"
+  },
+  "exifAllow": {
+    "message": "Allow access to this image"
+  },
+  "exifLoading": {
+    "message": "Reading image..."
+  },
+  "exifFetchFailed": {
+    "message": "The image could not be read. Allow access or choose the file yourself."
+  },
+  "exifUnsupported": {
+    "message": "This image format has no readable EXIF data."
+  },
+  "exifGpsWarning": {
+    "message": "This image contains location data."
+  },
+  "exifNone": {
+    "message": "No EXIF metadata found in this image."
+  },
+  "exifSummary": {
+    "message": "Summary"
+  },
+  "exifCamera": {
+    "message": "Camera"
+  },
+  "exifLens": {
+    "message": "Lens"
+  },
+  "exifExposure": {
+    "message": "Exposure"
+  },
+  "exifDate": {
+    "message": "Date"
+  },
+  "exifSoftware": {
+    "message": "Software"
+  },
+  "exifGps": {
+    "message": "GPS"
+  },
+  "exifAllTags": {
+    "message": "All tags"
+  },
+  "exifSearch": {
+    "message": "Search tags"
+  },
+  "exifStrip": {
+    "message": "Save without EXIF"
+  },
+  "exifStripFailed": {
+    "message": "Could not save. Try another file."
+  },
+  "exifCopyJson": {
+    "message": "Copy as JSON"
+  },
+  "colorPick": {
+    "message": "Pick a color from the screen"
+  },
+  "colorSetText": {
+    "message": "Use as text"
+  },
+  "colorSetBackground": {
+    "message": "Use as background"
+  },
+  "colorHistory": {
+    "message": "History"
+  },
+  "colorContrast": {
+    "message": "Contrast check"
+  },
+  "colorContrastHint": {
+    "message": "Pick a text color and a background color to compare them."
+  },
+  "colorSampleText": {
+    "message": "Sample text"
+  },
+  "colorLarge": {
+    "message": "large text"
+  },
+  "colorPass": {
+    "message": "pass"
+  },
+  "colorFail": {
+    "message": "fail"
+  },
+  "colorNoEyedropper": {
+    "message": "This browser does not support the eyedropper."
+  },
+  "colorPickFailed": {
+    "message": "The color could not be picked. Try again."
+  },
+  "colorPalette": {
+    "message": "Extract page palette"
+  },
+  "colorPaletteEmpty": {
+    "message": "No colors found on this page."
+  },
+  "colorPaletteFailed": {
+    "message": "The palette could not be read from this page."
+  },
+  "fontTitle": {
+    "message": "Font details"
+  },
+  "fontGenericUsed": {
+    "message": "Falls back to the browser default for this family."
+  },
+  "fontRendered": {
+    "message": "Font the browser is rendering"
+  },
+  "fontStack": {
+    "message": "Font stack"
+  },
+  "fontSize": {
+    "message": "Size"
+  },
+  "fontWeight": {
+    "message": "Weight"
+  },
+  "fontLineHeight": {
+    "message": "Line height"
+  },
+  "fontLetterSpacing": {
+    "message": "Letter spacing"
+  },
+  "fontColor": {
+    "message": "Color"
+  },
+  "fontCopyCss": {
+    "message": "Copy as CSS"
+  },
+  "fontGoogle": {
+    "message": "Search on Google Fonts"
+  },
+  "fontAgain": {
+    "message": "Inspect another"
+  },
+  "fontHint": {
+    "message": "Click any text to inspect its font. Press Esc to cancel."
+  },
+  "welcomeTitle": {
+    "message": "Welcome to Potpourri"
+  },
+  "welcomeSub": {
+    "message": "A toolbox of small utilities, all in one extension."
+  },
+  "welcomeTools": {
+    "message": "Tools"
+  },
+  "welcomeShortcuts": {
+    "message": "Shortcuts"
+  },
+  "welcomeShortcutsHint": {
+    "message": "Change shortcuts at chrome://extensions/shortcuts."
+  },
+  "welcomePrivacy": {
+    "message": "Privacy"
+  },
+  "welcomePrivacyText": {
+    "message": "Everything runs on your device. Potpourri sends no data anywhere and has no tracking."
+  },
+  "welcomeDone": {
+    "message": "Start using Potpourri"
+  },
+  "language": {
+    "message": "Language"
+  },
+  "langAuto": {
+    "message": "Automatic"
+  },
+  "optGeneral": {
+    "message": "General"
+  },
+  "optAppearance": {
+    "message": "Appearance"
+  },
+  "optTools": {
+    "message": "Tools"
+  },
+  "optBackup": {
+    "message": "Backup and restore"
+  },
+  "optLanguage": {
+    "message": "Language"
+  },
+  "optDisabledSites": {
+    "message": "Sites where always-on tools are off"
+  },
+  "optDisabledSitesHint": {
+    "message": "One site per line, for example example.com."
+  },
+  "optAccent": {
+    "message": "Accent color"
+  },
+  "optThemeHint": {
+    "message": "Light and dark mode follow your system."
+  },
+  "optBackupHint": {
+    "message": "Export your settings to a file, or restore them from one. Color history stays on this device."
+  },
+  "optExport": {
+    "message": "Export settings"
+  },
+  "optImport": {
+    "message": "Import settings"
+  },
+  "optReset": {
+    "message": "Reset to defaults"
+  },
+  "optExported": {
+    "message": "Settings exported."
+  },
+  "optImported": {
+    "message": "Settings imported."
+  },
+  "optImportFailed": {
+    "message": "This file is not a Potpourri settings file."
+  },
+  "optResetConfirm": {
+    "message": "Reset all Potpourri settings to defaults?"
+  }
+}

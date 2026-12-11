@@ -1,0 +1,12 @@
+body { width: 380px; min-height: 240px; padding: 12px; }
+header { display: flex; align-items: center; gap: 8px; }
+.logo { width: 28px; height: 28px; flex: none; }
+#chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 4px; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.pp-card .head { display: flex; align-items: center; gap: 8px; padding-right: 22px; }
+.grid > div > .pp-card { height: 100%; }
+.star { position: absolute; top: 6px; right: 6px; }
+.star[aria-pressed="true"] { color: var(--pp-accent); }
+.empty { padding: 24px 0; text-align: center; color: var(--pp-fg2); }
+.togglerow { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 6px; }
+.site { font-size: 11px; color: var(--pp-fg2); text-decoration: underline; background: none; border: 0; padding: 0; cursor: pointer; font-family: inherit; }

@@ -1,0 +1,20 @@
+.layout { display: grid; grid-template-columns: 200px 1fr; max-width: 900px; margin: 0 auto; min-height: 100vh; }
+nav { position: sticky; top: 0; align-self: start; padding: 24px 16px; display: flex; flex-direction: column; gap: 4px; }
+nav .brand { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; }
+nav .brand img { width: 28px; height: 28px; }
+nav a { padding: 6px 10px; border-radius: 8px; text-decoration: none; color: var(--pp-fg2); }
+nav a:hover, nav a:focus-visible { background: var(--pp-bg2); color: var(--pp-fg); }
+main { padding: 24px 24px 80px; }
+section { margin-bottom: 36px; }
+h2 { font-size: 18px; margin-bottom: 12px; }
+.field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; max-width: 420px; }
+.accents { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.accents button { width: 28px; height: 28px; border-radius: 50%; border: 2px solid transparent; cursor: pointer; }
+.accents button[aria-pressed="true"] { border-color: var(--pp-fg); }
+.accents input[type=color] { width: 36px; height: 28px; padding: 0; border: 0; background: none; }
+.tool { border: 1px solid var(--pp-border); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; }
+.tool-head { display: flex; align-items: center; gap: 12px; }
+.tool-head .text { flex: 1; }
+.tool-settings { margin-top: 8px; border-top: 1px solid var(--pp-border); padding-top: 6px; }
+.buttons { display: flex; gap: 8px; flex-wrap: wrap; }
+@media (max-width: 640px) { .layout { grid-template-columns: 1fr; } nav { position: static; flex-direction: row; flex-wrap: wrap; } }
